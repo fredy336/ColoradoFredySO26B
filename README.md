@@ -1,2 +1,2 @@
 # ColoradoFredySO26B
-Repositorio para la UA de SO26B de evidencias del repositorio xd
+Repositorio para la UA de SO26B de evidencias del repositorio 
